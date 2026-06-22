@@ -1,0 +1,6 @@
+django
+importlib-metadata
+djangorestframework
+psycopg2-binary
+django-environ
+pdfplumber

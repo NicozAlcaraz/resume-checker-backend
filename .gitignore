@@ -1,0 +1,34 @@
+# === Sensitive Credentials & Environment Files ===
+.env
+*.env
+.env.*
+secrets.json
+*.key
+
+# === Python & Django Junk ===
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# === Media & Static File Uploads (Keep code separated from storage) ===
+/media/
+/staticfiles/
+
+# === Docker Cache ===
+.dockerignore
+
+# === IDE & OS Specific Files ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
